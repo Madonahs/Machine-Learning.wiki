@@ -9,6 +9,9 @@ Meet the the amazing Collaborators:
 | :---: | :---: | :---: |:---: |
 
 
+[<img src="https://user-images.githubusercontent.com/11560987/38274053-3317505a-3753-11e8-950e-a77bc40c5cda.jpeg" width="100px;"/><br/><sub>Shivangi Singh</sub>](https://github.com/shivi72681)<br>
+| :---: | 
+
 
 
 
